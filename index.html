@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ascom Network — RF Planning, Drive Testing & Telecom Consulting</title>
+  <meta name="description" content="Ascom Network delivers AI‑assisted RF planning, 5G/4G drive testing, and telecom consulting for operators and enterprises across India and Central Asia." />
+  <link rel="canonical" href="https://ascomnetwork.com/" />
+  <meta property="og:title" content="Ascom Network — RF Planning, Drive Testing & Telecom Consulting" />
+  <meta property="og:description" content="AI‑assisted RF planning, 5G/4G drive testing, and telecom consulting." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ascomnetwork.com/" />
+  <meta name="theme-color" content="#0e1224" />
+  <style>
+    :root{
+      --bg:#0b0f1f; --ink:#f5f7ff; --muted:#b9c0ff; --brand:#6c8cff; --brand-2:#8ef1d6;
+      --card:#111631; --card2:#0f1430; --accent:#2a2f53; --rad:18px; --rad-sm:12px;
+      --shadow:0 10px 30px rgba(0,0,0,.3);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:radial-gradient(1200px 800px at 80% -20%,#1a2248,transparent),radial-gradient(800px 600px at -10% 10%,#12203a,transparent),var(--bg);color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;}
+    a{color:var(--brand);text-decoration:none}
+    .container{max-width:1200px;margin:0 auto;padding:24px}
+    header{position:sticky;top:0;backdrop-filter:saturate(140%) blur(10px);background:rgba(11,15,31,.6);border-bottom:1px solid #252a4d;z-index:20}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .logo{display:flex;align-items:center;gap:12px}
+    .logo-mark{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--brand),#5565ff 60%,#2f42ff);display:grid;place-items:center;box-shadow:var(--shadow)}
+    .logo-mark::after{content:"AN";font-weight:800;letter-spacing:.5px}
+    .logo h1{font-size:18px;margin:0;letter-spacing:.6px}
+    .nav a{padding:10px 14px;border-radius:10px}
+    .nav a:hover{background:rgba(255,255,255,.06)}
+    .cta{background:linear-gradient(90deg,var(--brand),#7aa7ff);color:#0c1030;font-weight:700;padding:10px 16px;border-radius:12px}
+
+    .hero{padding:90px 0 40px}
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center}
+    .kicker{color:var(--brand-2);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:13px}
+    .hero h2{font-size:42px;line-height:1.08;margin:10px 0 14px}
+    .hero p{color:var(--muted);font-size:18px;margin:0 0 20px}
+    .badges{display:flex;gap:12px;flex-wrap:wrap}
+    .badge{background:linear-gradient(180deg,#12183b,#0d1330);border:1px solid #2a2f53;border-radius:999px;padding:10px 14px;font-size:14px;display:flex;align-items:center;gap:8px}
+    .badge svg{width:18px;height:18px}
+    .hero-card{background:linear-gradient(180deg,#12183b,#0f1430);border:1px solid #2a2f53;border-radius:var(--rad);padding:20px;box-shadow:var(--shadow)}
+    .hero-mesh{height:340px;border-radius:var(--rad);background:radial-gradient(120px 90px at 20% 30%,rgba(110,140,255,.35),transparent),radial-gradient(160px 100px at 80% 70%,rgba(142,241,214,.35),transparent),linear-gradient(180deg,#0b0f1f,#101637);position:relative;overflow:hidden}
+    .hero-mesh::after{content:"";position:absolute;inset:0;background:conic-gradient(from 120deg at 50% 50%,transparent 0 40%,rgba(255,255,255,.04) 40% 60%,transparent 60% 100%);mix-blend:overlay}
+
+    .section{padding:56px 0}
+    .section h3{font-size:28px;margin:0 0 10px}
+    .section p.lead{color:var(--muted);margin:0 0 24px}
+
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:linear-gradient(180deg,#12183b,#0e1331);border:1px solid #2a2f53;border-radius:var(--rad);padding:18px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px}
+    .card h4{margin:8px 0 2px}
+    .card p{margin:0;color:var(--muted)}
+
+    .pill{display:inline-flex;gap:8px;align-items:center;background:#0b102a;border:1px solid #283057;padding:6px 10px;border-radius:999px;color:var(--muted);font-size:13px}
+
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+
+    .feature-list{display:grid;gap:10px}
+    .feature{display:flex;gap:12px;align-items:flex-start}
+    .feature svg{flex:0 0 auto;margin-top:2px}
+
+    .cta-bar{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 16px;border-radius:12px;border:1px solid #2a2f53;background:#0c1335;color:var(--ink);font-weight:600}
+    .btn.primary{background:linear-gradient(90deg,var(--brand),#7aa7ff);color:#0b0f1f;border-color:transparent}
+
+    .clients{display:flex;gap:24px;flex-wrap:wrap;opacity:.8}
+    .client{width:120px;height:44px;border-radius:10px;background:linear-gradient(180deg,#0d1330,#0a1129);border:1px dashed #2a2f53;display:grid;place-items:center;color:#6a73a5;font-size:12px}
+
+    .contact{background:linear-gradient(180deg,#0a0f27,#0b102a);border:1px solid #2a2f53;border-radius:var(--rad);padding:20px}
+    form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    label{display:grid;gap:6px;font-size:13px;color:#cbd1ff}
+    input,textarea{background:#0b112b;border:1px solid #2a2f53;border-radius:12px;padding:12px;color:var(--ink);font-size:15px}
+    textarea{grid-column:span 2;min-height:120px}
+    .submit{grid-column:span 2;justify-self:start}
+
+    footer{padding:28px 0;color:#8991c7;border-top:1px solid #252a4d}
+
+    @media (max-width: 960px){
+      .hero-grid{grid-template-columns:1fr}
+      .cards{grid-template-columns:1fr}
+      .grid-2{grid-template-columns:1fr}
+      form{grid-template-columns:1fr}
+      textarea,.submit{grid-column:span 1}
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Ascom Network",
+    "url": "https://ascomnetwork.com",
+    "logo": "https://ascomnetwork.com/logo.png",
+    "sameAs": [
+      "https://www.linkedin.com/",
+      "https://x.com/"
+    ],
+    "description": "AI‑assisted RF planning, 5G/4G drive testing, and telecom consulting for operators and enterprises."
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="logo" href="#">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <h1>Ascom Network</h1>
+      </a>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="cta">Get a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-grid">
+        <div>
+          <span class="kicker">Telecom. Simplified by AI.</span>
+          <h2>RF Planning & Drive Testing that moves <em>networks</em>—not just needles.</h2>
+          <p>We help operators, towers, and enterprises build, benchmark, and optimize 4G/5G networks using AI‑guided workflows and on‑ground expertise.</p>
+          <div class="badges">
+            <span class="badge" title="AI‑assisted RF Planning">
+              <!-- signal icon -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 20h2M6 20v-7M10 20v-4M14 20v-10M18 20v-14M22 20v-18"/></svg>
+              SignalAI™ RF Planning
+            </span>
+            <span class="badge" title="Smart drive tests">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12h18M12 3v18"/></svg>
+              DriveSense™ Testing
+            </span>
+            <span class="badge" title="Crowd+Probe analytics">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg>
+              NetPulse™ Analytics
+            </span>
+          </div>
+          <div class="cta-bar" style="margin-top:18px">
+            <a class="btn primary" href="#contact">Talk to an RF Expert</a>
+            <a class="btn" href="#solutions">See Solutions</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-mesh" role="img" aria-label="Abstract network mesh"></div>
+          <div style="display:flex;gap:12px;margin-top:12px;flex-wrap:wrap">
+            <span class="pill">5G/4G • NSA/SA • FWA</span>
+            <span class="pill">Crowdsourced + Drive Data</span>
+            <span class="pill">Planning • Audit • Optimization</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section container">
+      <h3>Services</h3>
+      <p class="lead">End‑to‑end radio services tailored for operators, towercos, and enterprises.</p>
+      <div class="cards">
+        <article class="card">
+          <span class="pill">RF Planning</span>
+          <h4>Coverage & Capacity Design</h4>
+          <p>AI‑assisted propagation modeling, PCI/PN planning, sectorization, and small‑cell densification. Deliverables include planning files, heatmaps, and rollout packs.</p>
+        </article>
+        <article class="card">
+          <span class="pill">Drive Testing</span>
+          <h4>Multi‑tech Field Measurements</h4>
+          <p>Layer‑3, QoS/QoE, and KPI audits with smart routes. We combine probe + crowd data to reveal true experience and rapid fixes.</p>
+        </article>
+        <article class="card">
+          <span class="pill">Consulting</span>
+          <h4>Telecom Strategy & Benchmarking</h4>
+          <p>Spectrum & band planning, 5G readiness, FWA rollout guidance, and competitive benchmarks to steer investment decisions.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="solutions" class="section container">
+      <div class="grid-2">
+        <div>
+          <h3>AI‑Powered Solutions</h3>
+          <p class="lead">Modular building blocks that plug into your toolchain.</p>
+          <div class="feature-list">
+            <div class="feature">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12c0-5 4-9 9-9s9 4 9 9-4 9-9 9-9-4-9-9Z"/><path d="M7 12l3 3 7-7"/></svg>
+              <div>
+                <strong>SignalAI™</strong>
+                <div class="muted">Learns from real‑world performance to suggest tilt/azimuth tweaks and channel plans.</div>
+              </div>
+            </div>
+            <div class="feature">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 10h10M7 14h6"/></svg>
+              <div>
+                <strong>DriveSense™</strong>
+                <div class="muted">Adaptive drive tests that prioritize low‑score corridors and dynamic handover zones.</div>
+              </div>
+            </div>
+            <div class="feature">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3v18M3 12h18"/></svg>
+              <div>
+                <strong>NetPulse™</strong>
+                <div class="muted">Fuses crowd + probe to monitor experience in near‑real‑time with city/cluster views.</div>
+              </div>
+            </div>
+          </div>
+          <div class="cta-bar" style="margin-top:16px">
+            <a class="btn" href="#contact">Request a Capabilities Deck</a>
+          </div>
+        </div>
+        <div class="contact">
+          <h4 style="margin:0 0 8px">Quick Contact</h4>
+          <p class="lead" style="margin:0 0 14px">Tell us about your city, band plan, and timelines. We’ll respond within 1 business day.</p>
+          <form name="contact" onsubmit="event.preventDefault(); alert('Thanks! We\'ll reach out shortly.');">
+            <label>Full Name
+              <input type="text" placeholder="Your name" required>
+            </label>
+            <label>Work Email
+              <input type="email" placeholder="name@company.com" required>
+            </label>
+            <label>Company
+              <input type="text" placeholder="Organization">
+            </label>
+            <label>City / Circles
+              <input type="text" placeholder="Delhi NCR, Mumbai, etc.">
+            </label>
+            <label>Project Brief
+              <textarea placeholder="e.g., 5G NSA audit for 300 sites; bands n78/n28; priority hotspots"></textarea>
+            </label>
+            <button class="btn primary submit" type="submit">Send Inquiry</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <h3>Trusted by teams building better networks</h3>
+      <p class="lead">Add your customer logos below. This strip auto‑wraps on mobile.</p>
+      <div class="clients">
+        <div class="client">Your Logo</div>
+        <div class="client">Your Logo</div>
+        <div class="client">Your Logo</div>
+        <div class="client">Your Logo</div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="grid-2">
+        <div>
+          <h3>Why Ascom Network?</h3>
+          <div class="feature-list">
+            <div class="feature">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3l7 4v10l-7 4-7-4V7l7-4Z"/><path d="M12 7v10"/></svg>
+              <div><strong>Operator‑grade rigor</strong><div class="muted">Methodologies aligned to industry standards and audit‑ready deliverables.</div></div>
+            </div>
+            <div class="feature">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12h16M12 4v16"/></svg>
+              <div><strong>AI where it matters</strong><div class="muted">We use ML to prioritize fixes—not to hide behind dashboards.</div></div>
+            </div>
+            <div class="feature">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 7l-8 10L4 13"/></svg>
+              <div><strong>Outcome‑first</strong><div class="muted">KPIs improved, complaints reduced, and projects shipped on time.</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h4 style="margin:0 0 10px">Case Study — Placeholder</h4>
+          <p class="lead" style="margin:0 0 10px">n78 capacity lift and call‑drop reduction across 250 sites in a metro circle using DriveSense™ and SignalAI™.</p>
+          <ul style="margin:0 0 0 18px;color:var(--muted)">
+            <li>↓ Call drops by 28% in 4 weeks</li>
+            <li>↑ Median 5G DL +22% in priority corridors</li>
+            <li>↑ HO success +4.8% after retune</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap">
+      <div>© <span id="y"></span> Ascom Network • All rights reserved</div>
+      <div>Placeholder address • <a href="mailto:hello@ascomnetwork.com">hello@ascomnetwork.com</a> • +91‑XXXXXXXXXX</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
